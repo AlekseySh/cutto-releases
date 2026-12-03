@@ -6,6 +6,21 @@
         <description>Signed CUTTO application updates for macOS.</description>
         <language>en</language>
         <item>
+            <title>0.6.7</title>
+            <pubDate>Thu, 03 Dec 2026 22:13:03 +0700</pubDate>
+            <sparkle:version>0.6.7</sparkle:version>
+            <sparkle:shortVersionString>0.6.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- Standard split-screen proposals now align faces automatically when the source footage supports it.
+- Apply verified base framing across visible and hidden cameras. Resolve geometry verification now tolerates insignificant rounding differences.
+- Cut previews use a shared waveform scale and show full camera labels when they fit.
+
+If you use CUTTO Bridge, save your project and close Resolve before updating. Reopen Resolve after installation.
+]]></description>
+            <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/v0.6.7/DOWNLOAD_CUTTO-0.6.7-macOS-arm64.zip" length="121318096" type="application/octet-stream" sparkle:edSignature="6rdC0nc7M82BVtYImvdIgdzbWCaUEUwD8nkx7tAK7ebZ8IvQRMRKT8+wzBPHEvi1IYFUz0BHk8ARqv1w5gHnAQ=="/>
+        </item>
+        <item>
             <title>0.6.6</title>
             <pubDate>Tue, 01 Dec 2026 04:42:13 +0700</pubDate>
             <sparkle:version>0.6.6</sparkle:version>
