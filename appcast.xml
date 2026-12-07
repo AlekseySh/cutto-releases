@@ -6,6 +6,17 @@
         <description>Signed CUTTO application updates for macOS.</description>
         <language>en</language>
         <item>
+            <title>0.7.1</title>
+            <pubDate>Tue, 08 Dec 2026 04:00:24 +0700</pubDate>
+            <sparkle:version>0.7.1</sparkle:version>
+            <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[Switch between English and Russian in CUTTO and copy editing guides in either language. Choose a transcription language for your project or let CUTTO detect it. For local transcription, upgrade to CUTTO Local Transcript 0.2.2 and register it again. Save and close DaVinci Resolve before updating, then reopen it.
+]]></description>
+            <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/v0.7.1/DOWNLOAD_CUTTO-0.7.1-macOS-arm64.zip" length="119505836" type="application/octet-stream" sparkle:edSignature="j4FRNOiluCITRfDS7pUDbnpiFd3tKSuxPyOi1/7rPmpisrNH/5UMsFb2wel53wnAmYydG180evNistXZsFkgDQ=="/>
+        </item>
+        <item>
             <title>0.7.0</title>
             <pubDate>Sun, 06 Dec 2026 22:03:43 +0700</pubDate>
             <sparkle:version>0.7.0</sparkle:version>
