@@ -6,6 +6,17 @@
         <description>Signed CUTTO application updates for macOS.</description>
         <language>en</language>
         <item>
+            <title>0.7.2</title>
+            <pubDate>Thu, 10 Dec 2026 06:32:14 +0700</pubDate>
+            <sparkle:version>0.7.2</sparkle:version>
+            <sparkle:shortVersionString>0.7.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[CUTTO now splits long timelines and large previews into smaller pages to reduce missing text and images. Editors can work on separate segments of one shared timeline. Setup and transcription controls are clearer. Save your project and close DaVinci Resolve before updating, then reopen it.
+]]></description>
+            <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/v0.7.2/DOWNLOAD_CUTTO-0.7.2-macOS-arm64.zip" length="119504648" type="application/octet-stream" sparkle:edSignature="6gW55Rr4NaY4uTN2JTeu4ARiNLZ0oDiSp88Q2sMw/aqeUVVmJKMnHgLgbfNkJ2+TwG8wr5mzxwFazY6Aae26CA=="/>
+        </item>
+        <item>
             <title>0.7.1</title>
             <pubDate>Tue, 08 Dec 2026 04:00:24 +0700</pubDate>
             <sparkle:version>0.7.1</sparkle:version>
