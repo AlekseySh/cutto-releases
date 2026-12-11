@@ -1,12 +1,10 @@
 {
   "macos": {
     "cutto_version": "0.7.3",
-    "transcript_tag": "v0.2.2",
     "cli_protocol": 2
   },
   "windows": {
     "cutto_version": "0.7.3",
-    "transcript_tag": "v0.2.2",
     "cli_protocol": 2
   }
 }
