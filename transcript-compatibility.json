@@ -4,7 +4,7 @@
     "cli_protocol": 3
   },
   "windows": {
-    "cutto_version": "0.7.3",
-    "cli_protocol": 2
+    "cutto_version": "0.8.0",
+    "cli_protocol": 3
   }
 }

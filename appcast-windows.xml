@@ -1,51 +1,19 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>CUTTO Windows x64 updates</title>
     <link>https://raw.githubusercontent.com/AlekseySh/cutto-releases/main/appcast-windows.xml</link>
     <language>en</language>
     <item>
-      <title>CUTTO 0.7.3 for Windows</title>
-      <pubDate>Thu, 10 Dec 2026 10:04:04 +0000</pubDate>
-      <sparkle:version>0.7.3</sparkle:version>
-      <sparkle:shortVersionString>0.7.3</sparkle:shortVersionString>
+      <title>CUTTO 0.8.0 for Windows</title>
+      <pubDate>Mon, 14 Dec 2026 23:58:35 +0000</pubDate>
+      <sparkle:version>0.8.0</sparkle:version>
+      <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
-      <description>CUTTO now offers English and Russian controls, shared timeline segments and smaller preview pages. Claude keeps timeline text and decision IDs visible during review. CUTTO rejects unrecognized tool arguments and reports progress more reliably when media analysis starts slowly.
+      <description>CUTTO now flags suspected loops and missing passages in local transcripts, keeps other speakers readable and protects affected audio from automatic pause shortening. Split views align faces more accurately and flag conflicting head turns.
 
-Save your project and close DaVinci Resolve. Run the Windows x64 setup to install or update CUTTO, then reopen Resolve to load the Bridge. Windows may warn that the app is unsigned. Local transcription requires a separate CPU module.
-</description>
-      <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/windows-v0.7.3/DOWNLOAD_CUTTO-0.7.3-windows-x64-setup.exe" length="135786133" type="application/octet-stream" sparkle:os="windows-x64" sparkle:version="0.7.3" sparkle:shortVersionString="0.7.3" sparkle:edSignature="nDsM9JWMECo8HRznSm0Ijzxc9PihwKlzMtOapLCY5uVWDUsVVXO3OKUnESEjZf7cPwH5/n0a2s0WpYMZ8CbcBA==" />
-    </item>
-  <item>
-      <title>CUTTO 0.7.0 for Windows</title>
-      <pubDate>Sun, 06 Dec 2026 18:26:48 +0000</pubDate>
-      <sparkle:version>0.7.0</sparkle:version>
-      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
-      <description>CUTTO 0.7.0 processes the complete recording with either ElevenLabs or CUTTO Local Transcript. Local transcription uses a separately installed CPU module. Earlier transcripts may need to be rebuilt. Rebuilding with ElevenLabs can incur cloud charges.
-
-Save your project and close DaVinci Resolve before running the Windows x64 setup. Reopen Resolve after the installation to load the updated Bridge. Windows may show a warning because the application is unsigned.
-</description>
-      <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/windows-v0.7.0/DOWNLOAD_CUTTO-0.7.0-windows-x64-setup.exe" length="135752496" type="application/octet-stream" sparkle:os="windows-x64" sparkle:version="0.7.0" sparkle:shortVersionString="0.7.0" sparkle:edSignature="Gy63/J6HEEAtr0J2CCobAUfk5AhTHSvsjIjy2HXXf3AwCu5YxdlTf5c7mdw5ky0mLodC/IH94gfEwYa5ClXRAg==" />
-    </item>
-  <item>
-      <title>CUTTO 0.6.0 for Windows</title>
-      <pubDate>Tue, 17 Nov 2026 20:51:12 +0000</pubDate>
-      <sparkle:version>0.6.0</sparkle:version>
-      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
-      <description>Download `DOWNLOAD_CUTTO-0.6.0-windows-x64-setup.exe` to install CUTTO or update an existing owned installation.
-
-- Split long timelines into verified working parts, then combine edited parts into a checked master.
-- Coordinate agents across timelines and inspect several timeline ranges in one call.
-- Prepare multichannel recordings as separate WAV sources.
-- View gift transcription status and estimated remaining hours in Account settings.
-- Improve source references, camera assignments and edit verification.
-- Use one complete setup file for first installation, manual updates and in-app updates.
-
-Save your project and close DaVinci Resolve, CUTTO and MCP before running setup. Reopen Resolve afterward to load the updated Bridge. The app has no paid Authenticode certificate; Windows may show an unsigned-app warning.
-</description>
-      <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/windows-v0.6.0/DOWNLOAD_CUTTO-0.6.0-windows-x64-setup.exe" length="137197819" type="application/octet-stream" sparkle:os="windows-x64" sparkle:version="0.6.0" sparkle:shortVersionString="0.6.0" sparkle:edSignature="bqxOa+P2BGOaUAFYGuA62BxxtMI7XuDv8nUDk3oOLeKe60omR6420jfWis9T2IYgf16Qd1NEk9MPXnFs+CkYAQ==" />
+Save your project and close Resolve and CUTTO. Run the Windows x64 setup to install or update CUTTO, then reopen Resolve to load the Bridge. Windows may warn that the app is unsigned. Local transcription requires the separate CPU module CUTTO Local Transcript 0.3.0. Register it again after upgrading.</description>
+      <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/windows-v0.8.0/DOWNLOAD_CUTTO-0.8.0-windows-x64-setup.exe" length="135829974" type="application/octet-stream" sparkle:os="windows-x64" sparkle:version="0.8.0" sparkle:shortVersionString="0.8.0" sparkle:edSignature="iMYCYV9u+L2nB2Ac0YTE+fNdXLPIRXONkS94AfxrNtVmP59a1dtlp1aKpzZQ4UPjDUmgreXCr3VKUy23g3EsDA==" />
     </item>
   </channel>
 </rss>
