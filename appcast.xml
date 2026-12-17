@@ -19,17 +19,6 @@ Save your project and close DaVinci Resolve before updating, then reopen it.
             <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/v0.8.1/DOWNLOAD_CUTTO-0.8.1-macOS-arm64.zip" length="119657348" type="application/octet-stream" sparkle:edSignature="Qt2b6rf9AC8QRGTzKNLFbEWxq48x9yzldBRbP6WxZg2xsRpVXDIvV7o2caNDnFmQmxuZTlsD2QWm/yEF+UDNDA=="/>
         </item>
         <item>
-            <title>0.8.0</title>
-            <pubDate>Tue, 15 Dec 2026 06:19:19 +0700</pubDate>
-            <sparkle:version>0.8.0</sparkle:version>
-            <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[CUTTO now flags suspected loops and missing passages in local transcripts, keeps other speakers readable and protects affected audio from automatic pause shortening. Split views align faces more accurately and flag conflicting head turns. For local transcription, install CUTTO Local Transcript 0.3.0 and register it again. Save your project and close DaVinci Resolve before updating, then reopen it.
-]]></description>
-            <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/v0.8.0/DOWNLOAD_CUTTO-0.8.0-macOS-arm64.zip" length="119557943" type="application/octet-stream" sparkle:edSignature="z1HGOt/H05jITh/odPiKswx4QiiwIIDv7UVLwNzVjzQaisYh4eIKcCJXWCsiYJnudFFsbtvydeave4Ynpl/pAw=="/>
-        </item>
-        <item>
             <title>0.7.2</title>
             <pubDate>Thu, 10 Dec 2026 06:32:14 +0700</pubDate>
             <sparkle:version>0.7.2</sparkle:version>
