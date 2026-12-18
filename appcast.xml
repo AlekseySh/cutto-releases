@@ -21,19 +21,6 @@ Save your project and close DaVinci Resolve before updating, then reopen it.
             <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/v0.8.2/DOWNLOAD_CUTTO-0.8.2-macOS-arm64.zip" length="119665837" type="application/octet-stream" sparkle:edSignature="xS9nZssiVuqAcTaLOl1DoUJoxNbG8Ha6Ad40eoLOSby9ENF2UxhJNNioZPUH6aH7K82AcMe4YDg7CEzBNNEGAg=="/>
         </item>
         <item>
-            <title>0.8.1</title>
-            <pubDate>Fri, 18 Dec 2026 05:26:05 +0700</pubDate>
-            <sparkle:version>0.8.1</sparkle:version>
-            <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[CUTTO now uses source audio to fine-tune cuts when removing dialogue. Your editor can inspect waveforms and word timing across microphones, then adjust dialogue cuts and shortened pauses frame by frame before applying them.
-
-Save your project and close DaVinci Resolve before updating, then reopen it.
-]]></description>
-            <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/v0.8.1/DOWNLOAD_CUTTO-0.8.1-macOS-arm64.zip" length="119657348" type="application/octet-stream" sparkle:edSignature="Qt2b6rf9AC8QRGTzKNLFbEWxq48x9yzldBRbP6WxZg2xsRpVXDIvV7o2caNDnFmQmxuZTlsD2QWm/yEF+UDNDA=="/>
-        </item>
-        <item>
             <title>0.7.2</title>
             <pubDate>Thu, 10 Dec 2026 06:32:14 +0700</pubDate>
             <sparkle:version>0.7.2</sparkle:version>
