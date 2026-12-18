@@ -5,16 +5,18 @@
     <link>https://raw.githubusercontent.com/AlekseySh/cutto-releases/main/appcast-windows.xml</link>
     <language>en</language>
     <item>
-      <title>CUTTO 0.8.1 for Windows</title>
-      <pubDate>Thu, 17 Dec 2026 23:03:02 +0000</pubDate>
-      <sparkle:version>0.8.1</sparkle:version>
-      <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+      <title>CUTTO 0.8.2 for Windows</title>
+      <pubDate>Fri, 18 Dec 2026 21:42:02 +0000</pubDate>
+      <sparkle:version>0.8.2</sparkle:version>
+      <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
-      <description>CUTTO now uses source audio to fine-tune cuts when removing dialogue. Your editor can inspect waveforms and word timing across microphones, then adjust dialogue cuts and shortened pauses frame by frame before applying them.
+      <description>CUTTO uses source audio to find cleaner cuts when shortening pauses. The preview shows the resulting pause length. This release also fixes Windows source-path checks for audio cuts and adds diagnostics for slow Resolve connections.
 
-Save your project and close Resolve and CUTTO. Run the Windows x64 setup to install or update CUTTO, then reopen Resolve to load the Bridge. Windows may warn that the app is unsigned. Local transcription requires the separate CPU module CUTTO Local Transcript 0.3.0.
+Local transcription now requires an explicit language. Update to CUTTO Local Transcript 0.4.0, register its new executable in CUTTO, then restart MCP. You can reuse your models.
+
+Save your project and close Resolve and CUTTO before running the Windows x64 setup. Reopen Resolve afterward to load the Bridge. Windows may warn that the app is unsigned.
 </description>
-      <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/windows-v0.8.1/DOWNLOAD_CUTTO-0.8.1-windows-x64-setup.exe" length="135943357" type="application/octet-stream" sparkle:os="windows-x64" sparkle:version="0.8.1" sparkle:shortVersionString="0.8.1" sparkle:edSignature="y6Xmxw+SsowTBaTmY7ueHwr8hOLw7U6+QVx0jnBUw35Xt5B9fq+ka9OFhXsV6+s4JDjmMQBh8jh+iWxkqbjYCg==" />
+      <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/windows-v0.8.2/DOWNLOAD_CUTTO-0.8.2-windows-x64-setup.exe" length="135974170" type="application/octet-stream" sparkle:os="windows-x64" sparkle:version="0.8.2" sparkle:shortVersionString="0.8.2" sparkle:edSignature="6v6E+e/pMt8twuk8WN0cNwDXJR+SJfVwXjvv3+crV3Vqfcf2ptlpWAiaz4/OgmEtd4B9XUY0wmRfgbTXBpkvDg==" />
     </item>
   </channel>
 </rss>
