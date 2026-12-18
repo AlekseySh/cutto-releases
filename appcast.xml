@@ -6,6 +6,21 @@
         <description>Signed CUTTO application updates for macOS.</description>
         <language>en</language>
         <item>
+            <title>0.8.2</title>
+            <pubDate>Sat, 19 Dec 2026 03:27:38 +0700</pubDate>
+            <sparkle:version>0.8.2</sparkle:version>
+            <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[CUTTO now uses source audio to find cleaner cuts when shortening pauses. The preview shows the resulting pause length.
+
+Local transcription now requires an explicit language. Update CUTTO Local Transcript to 0.4.0, register it in CUTTO and restart MCP. You can reuse your models.
+
+Save your project and close DaVinci Resolve before updating, then reopen it.
+]]></description>
+            <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/v0.8.2/DOWNLOAD_CUTTO-0.8.2-macOS-arm64.zip" length="119665837" type="application/octet-stream" sparkle:edSignature="xS9nZssiVuqAcTaLOl1DoUJoxNbG8Ha6Ad40eoLOSby9ENF2UxhJNNioZPUH6aH7K82AcMe4YDg7CEzBNNEGAg=="/>
+        </item>
+        <item>
             <title>0.8.1</title>
             <pubDate>Fri, 18 Dec 2026 05:26:05 +0700</pubDate>
             <sparkle:version>0.8.1</sparkle:version>
