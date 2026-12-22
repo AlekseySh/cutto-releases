@@ -1,1 +1,1 @@
-# CUTTO for macOS
+# CUTTO
