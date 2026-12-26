@@ -5,18 +5,23 @@
     <link>https://raw.githubusercontent.com/AlekseySh/cutto-releases/main/appcast-windows.xml</link>
     <language>en</language>
     <item>
-      <title>CUTTO 0.8.2 for Windows</title>
-      <pubDate>Fri, 18 Dec 2026 21:42:02 +0000</pubDate>
-      <sparkle:version>0.8.2</sparkle:version>
-      <sparkle:shortVersionString>0.8.2</sparkle:shortVersionString>
+      <title>CUTTO 0.9.0 for Windows</title>
+      <pubDate>Sat, 26 Dec 2026 14:45:50 +0000</pubDate>
+      <sparkle:version>0.9.0</sparkle:version>
+      <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>10.0</sparkle:minimumSystemVersion>
-      <description>CUTTO uses source audio to find cleaner cuts when shortening pauses. The preview shows the resulting pause length. This release also fixes Windows source-path checks for audio cuts and adds diagnostics for slow Resolve connections.
+      <description># CUTTO 0.9.0
 
-Local transcription now requires an explicit language. Update to CUTTO Local Transcript 0.4.0, register its new executable in CUTTO, then restart MCP. You can reuse your models.
+- CUTTO now uses consistent editing terms across the desktop app, agent prompts, and MCP tools, including **Script**, **Split Screen**, and **Pauses**.
+- If you use Codex or Claude Code, open a new chat after updating, refresh CUTTO's tools, and bind your timeline again.
+- CUTTO asks you to accept the terms before sending a sign-in code. You can open the policy links from CUTTO settings.
+- The setup prompts now explain how to use custom transcription adapters.
 
-Save your project and close Resolve and CUTTO before running the Windows x64 setup. Reopen Resolve afterward to load the Bridge. Windows may warn that the app is unsigned.
+Some projects prepared in 0.8.x need their CUTTO configuration rebuilt for 0.9.0.
+
+Save your work and close DaVinci Resolve before updating. Reopen Resolve after the update. The per-user installer is unsigned by Windows Authenticode and Windows may warn or block it according to your security policy.
 </description>
-      <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/windows-v0.8.2/DOWNLOAD_CUTTO-0.8.2-windows-x64-setup.exe" length="135974170" type="application/octet-stream" sparkle:os="windows-x64" sparkle:version="0.8.2" sparkle:shortVersionString="0.8.2" sparkle:edSignature="6v6E+e/pMt8twuk8WN0cNwDXJR+SJfVwXjvv3+crV3Vqfcf2ptlpWAiaz4/OgmEtd4B9XUY0wmRfgbTXBpkvDg==" />
+      <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/windows-v0.9.0/DOWNLOAD_CUTTO-0.9.0-windows-x64-setup.exe" length="135991450" type="application/octet-stream" sparkle:os="windows-x64" sparkle:version="0.9.0" sparkle:shortVersionString="0.9.0" sparkle:edSignature="r4I2nK+4bmguLmDspy3OeaE4OJ6s0Ib35woE7RrN2vgTzDPjYnqnAk8Cw5DA7JIkanuc3FVPUWPns9C2VTKYBg==" />
     </item>
   </channel>
 </rss>
