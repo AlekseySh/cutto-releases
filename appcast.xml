@@ -6,20 +6,24 @@
         <description>Signed CUTTO application updates for macOS.</description>
         <language>en</language>
         <item>
-            <title>0.8.4</title>
-            <pubDate>Tue, 22 Dec 2026 11:26:10 +0700</pubDate>
-            <sparkle:version>0.8.4</sparkle:version>
-            <sparkle:shortVersionString>0.8.4</sparkle:shortVersionString>
+            <title>0.9.0</title>
+            <pubDate>Sat, 26 Dec 2026 18:34:12 +0700</pubDate>
+            <sparkle:version>0.9.0</sparkle:version>
+            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[CUTTO can now group consecutive recordings from one camera on a single track. During preparation, it flags possible overlaps and checks sync against the recorded media.
+            <description sparkle:format="markdown"><![CDATA[# CUTTO 0.9.0
 
-The preparation overview is easier to read. You can open the Privacy Policy and Terms of Service from sign-in and Account settings.
+- CUTTO now uses consistent editing terms across the desktop app, agent prompts, and MCP tools, including **Script**, **Split Screen**, and **Pauses**.
+- If you use Codex or Claude Code, open a new chat after updating, refresh CUTTO's tools, and bind your timeline again.
+- CUTTO asks you to accept the terms before sending a sign-in code. You can open the policy links from CUTTO settings.
+- The setup prompts now explain how to use custom transcription adapters.
 
-Save your project and close DaVinci Resolve before updating, then reopen it.
+Save your work and close DaVinci Resolve before updating. Reopen Resolve after the update.
 ]]></description>
-            <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/v0.8.4/DOWNLOAD_CUTTO-0.8.4-macOS-arm64.zip" length="119699679" type="application/octet-stream" sparkle:edSignature="AKlZWdbw2c94C+E7PykMmbl03gX2BgsxYrdQIVznME9oP6oMfcfUhR7L3bJcZYe9lKCkngWlsEcaNuALHWsPAg=="/>
+            <enclosure url="https://github.com/AlekseySh/cutto-releases/releases/download/v0.9.0/DOWNLOAD_CUTTO-0.9.0-macOS-arm64.zip" length="119705628" type="application/octet-stream" sparkle:edSignature="Hywlr/kAKXM56SpOOIEIW0igdMyQvuIJ9GYP1KLfwx3M9r+QOTO6dD5mNBBvkDuIq+lWd9CWW2nQK6K0WQjpBQ=="/>
         </item>
+        
         <item>
             <title>0.7.2</title>
             <pubDate>Thu, 10 Dec 2026 06:32:14 +0700</pubDate>
